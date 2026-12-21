@@ -1,0 +1,16 @@
+{
+  "monitors": [
+    {
+      "id": "1",
+      "name": "Portfolio Website",
+      "url": "https://portfolio.onrender.com",
+      "enabled": true
+    },
+    {
+      "id": "2",
+      "name": "Backend API",
+      "url": "https://backend.onrender.com",
+      "enabled": true
+    }
+  ]
+}
