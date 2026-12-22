@@ -44,7 +44,7 @@ const testConfig = {
   monitors: [
     { id: "1", name: "Example", url: "https://example.com", enabled: true },
     { id: "2", name: "HTTP error", url: "https://httpstat.us/500", enabled: true },
-    { id: "3", name: "Bad host", url: "https://this-host-does-not-exist-monitorly.invalid", enabled: true },
+    { id: "3", name: "Bad host", url: "https://this-host-does-not-exist-devinator.invalid", enabled: true },
     { id: "4", name: "Disabled", url: "https://example.com", enabled: false },
   ],
 };

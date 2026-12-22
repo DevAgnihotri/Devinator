@@ -32,7 +32,7 @@ function headers(token: string): HeadersInit {
     Authorization: `Bearer ${token}`,
     Accept: "application/vnd.github+json",
     "X-GitHub-Api-Version": "2022-11-28",
-    "User-Agent": "Monitorly/1.0",
+    "User-Agent": "Devinator/1.0",
   };
 }
 

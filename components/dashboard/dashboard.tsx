@@ -84,7 +84,7 @@ export function Dashboard() {
             <Activity className="h-5 w-5" aria-hidden="true" />
           </div>
           <div>
-            <h1 className="text-2xl font-bold tracking-tight">Monitorly</h1>
+            <h1 className="text-2xl font-bold tracking-tight">Devinator</h1>
             <p className="text-sm text-muted-foreground">Personal render keep-alive monitor</p>
           </div>
         </div>

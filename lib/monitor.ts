@@ -73,7 +73,7 @@ async function checkOne(
     try {
       const response = await fetch(safeUrl, {
         method: "GET",
-        headers: { "User-Agent": "Monitorly/1.0 (+personal uptime monitor)" },
+        headers: { "User-Agent": "Devinator/1.0 (+personal uptime monitor)" },
         signal: controller.signal,
         redirect: "follow",
         cache: "no-store",

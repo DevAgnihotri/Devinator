@@ -11,6 +11,12 @@
       "name": "Backend API",
       "url": "https://backend.onrender.com",
       "enabled": true
+    },
+    {
+      "id": "3",
+      "name": "Drone Security Analyst",
+      "url": "https://dronesecurityanalystagent.vercel.app",
+      "enabled": true
     }
   ]
 }

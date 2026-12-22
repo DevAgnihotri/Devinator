@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Monitorly | Personal Uptime Monitor",
+  title: "Devinator | Personal Uptime Monitor",
   description: "A lightweight personal uptime dashboard for Render-hosted services.",
 };
 
