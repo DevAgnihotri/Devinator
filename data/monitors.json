@@ -17,6 +17,12 @@
       "name": "Drone Security Analyst",
       "url": "https://dronesecurityanalystagent.vercel.app",
       "enabled": true
+    },
+    {
+      "id": "4",
+      "name": "Drone Security Analyst",
+      "url": "https://derezz.onrender.com",
+      "enabled": true
     }
   ]
 }
